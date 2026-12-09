@@ -1,2 +1,4 @@
 https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping/KeyMappingKrEx.rar
 https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping/KeyMappingKrEn.rar
+https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping/KeyMappingFlachEx.rar
+https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping/KeyMappingFlachEn.rar
