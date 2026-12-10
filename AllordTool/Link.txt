@@ -7,3 +7,12 @@ https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping
 https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping/KeyMappingLiteEx.rar
 https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping/KeyMappingLiteEn.rar
 https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping/KeyMappingOrgnal.rar
+https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping/KeyMappingKrEx64.rar
+https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping/KeyMappingKrEn64.rar
+https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping/KeyMappingFlachEx64.rar
+https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping/KeyMappingFlachEn64.rar
+https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping/KeyMappingIndiaEx64.rar
+https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping/KeyMappingIndiaEn64.rar
+https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping/KeyMappingLiteEx64.rar
+https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping/KeyMappingLiteEn64.rar
+https://raw.githubusercontent.com/ALLORD89/Allordtoll/main/AllordTool/KeyMapping/KeyMappingOrgnal64.rar
